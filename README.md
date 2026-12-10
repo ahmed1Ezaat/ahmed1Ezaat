@@ -1,16 +1,17 @@
-## Hi there 👋
+# 👋 Hi, I'm Ahmed Ezzat
+### Flutter Developer | Firebase Specialist
 
-<!--
-**ahmed1Ezaat/ahmed1Ezaat** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Welcome to my GitHub profile! I build scalable mobile and web applications.
 
-Here are some ideas to get you started:
+## 🚀 Featured Projects
+### 🛒 Top Sooq - Full Stack E-commerce Ecosystem
+A complete E-commerce system built with Flutter, Firebase, and GetX.
+- **[Live Admin Dashboard](https://store-app-1fd6c.web.app)** (Email: admin@demo.com | Pass: Demo@1234)
+- [Admin Panel Source Code](https://github.com/ahmed1Ezaat/TopSooq-Admin-Panel)
+- [Customer Store App Source Code](https://github.com/ahmed1Ezaat/TopSooq-Store-App)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 🛠️ Tech Stack
+Flutter, Dart, Firebase, GetX, REST APIs, Git.
+
+## 📫 How to reach me
+- LinkedIn: [Ahmed Ezzat](https://www.linkedin.com/in/ahmed-ezzat-981ba323b)
